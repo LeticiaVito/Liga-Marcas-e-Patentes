@@ -1,0 +1,1266 @@
+
+.prime{
+
+    background-color: aliceblue;
+}
+
+
+
+.container {
+    display: grid;
+    place-items: center; /* Centraliza tanto na horizontal quanto na vertical */
+    height: 100vh;
+    width: 100%;
+}
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url("img/fundinho novo2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6); /* fundo semitransparente opcional */
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 90%;
+}
+
+.h1 {
+    font-size: 46px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    margin-bottom: 20px;
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+
+
+
+
+.MinhaFigura {
+ width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    display: block;
+}
+
+
+
+.MinhaFigura img {
+    width: 100%; /* Faz a imagem ocupar toda a largura da div */
+    height: auto; /* Mantém a proporção da imagem */
+    background-color: rgba(0, 0, 0, 0.884);
+}
+/* Estilo para o contêiner da frase piscando e do botão */
+.piscando-container {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Espaço entre a frase e o botão */
+    background-color: black; /* Fundo preto permanece */
+    padding: 20px; /* Adiciona espaço interno */
+    border-radius: 10px; /* Cantos arredondados */
+}
+
+/* Efeito de piscar na frase */
+.piscando {
+    font-size: 25px;
+    font-weight: bold;
+    color: yellow; /* Cor inicial */
+    animation: piscar 1s infinite; /* Animação infinita */
+}
+
+/* Definição da animação de piscar */
+@keyframes piscar {
+    0%, 100% {
+        color: yellow; /* Cor no início e no fim */
+    }
+    50% {
+        color: white; /* Cor no meio */
+    }
+}
+
+/* Estilo do botão dentro do contêiner */
+.whatsapp-button {
+    background-color: #FFD700; /* Amarelo ouro */
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px; /* Cantos arredondados */
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Sombra suave */
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* Hover para o botão */
+.whatsapp-button:hover {
+    background-color: #E6C300; /* Tom mais escuro */
+    transform: scale(1.1); /* Aumenta o botão ao passar o mouse */
+}
+
+
+.whatsapp-button i {
+    margin-right: 5px;
+  
+}
+
+.lele {
+    display: flex; /* Flexbox para alinhar os quadrados lado a lado */
+    justify-content: space-between; /* Espaçamento proporcional entre os itens */
+    gap: 20px; /* Espaço fixo entre os quadros */
+    width: 100%; /* Faz os quadros preencherem toda a largura */
+    margin-top: 20px; /* Espaço superior */
+}
+
+.quadrado {
+    flex: 1; /* Cada quadrado ocupa um espaço igual */
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 12px; /* Bordas arredondadas */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 110px;
+}
+
+.circular-image {
+    width: 100px; /* Aumentar o tamanho da imagem */
+    height: 100px;
+    border-radius: 50%; /* Torna a imagem circular */
+    object-fit: cover; /* Garante que a imagem preencha o espaço circular */
+    margin-bottom: 10px; /* Espaço entre a imagem e o texto */
+}
+
+.textinho1{
+    text-align: center;
+    align-items: center;
+}
+.textinho_h1{
+   
+        color: white;
+        font-weight: bold;
+        font-size: 40px;
+        margin-bottom: 30px;
+    
+}
+.logo {
+    height: auto;
+    width: 400px; /* Ajuste o tamanho conforme necessário */
+   
+  
+}
+.h5{
+font-size: 80px;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+margin-top: -35px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+    
+    .wave {
+   position: absolute;
+   letter-spacing: 1px;
+   background: linear-gradient(60deg, rgba(84,58,163,1)0% rgba(0,172,193,1) 100%);
+  color: white;
+  
+
+}
+
+
+.serv{
+
+        font-family: "Abril Fatface", serif;
+        font-weight: 400;
+       
+      
+      
+    font-size: 80px;
+    position: absolute;
+    color: aliceblue;
+    margin-top: -20px;
+    margin-left: 10px;
+}
+
+
+
+.registro{
+
+    color: aliceblue;
+    text-align: center;
+    font-size: 60px;
+    margin-top: 80px;
+}
+.p21{
+    font-size: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+.waves{
+  
+    width: 100%;
+    height: 15vh;
+    margin-bottom: 41px;
+    min-height: 100px;
+    max-height: 150px;
+}
+
+
+
+
+.social-buttons {
+    display: flex;
+    justify-content: flex-end; /* Posiciona os botões no canto direito */
+    gap: 15px; /* Ajusta o espaçamento entre os botões */
+    margin-right: 20px; /* Margem da borda direita */
+    margin-top: 13px; /* Margem superior */
+    position: absolute; /* Garante posicionamento fixo no canto */
+    top: 20px; /* Ajusta a distância do topo */
+    right: 20px; /* Ajusta a distância da borda direita */
+}
+
+.social-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px; /* Tamanho do botão */
+    height: 60px; /* Tamanho do botão */
+    background-color: white; /* Fundo branco para destaque */
+    border-radius: 50%; /* Formato circular */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Sombra suave */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-button i {
+    font-size: 24px; /* Tamanho do ícone */
+    color: black; /* Cor preta para o ícone */
+    text-decoration: none; /* Remove qualquer sublinhado */
+}
+
+
+.social-buttons a {
+    text-decoration: none; /* Remove a linha sublinhada dos links */
+}
+
+.social-button i {
+    font-size: 30px; /* Tamanho do ícone */
+    color: black; /* Cor do ícone */
+}
+
+
+
+
+/* Ajuste do contêiner da logo */
+.header {
+    padding: 10px;
+    background-color: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: auto; /* Remove a altura fixa */
+    flex-wrap: wrap; /* Permite quebra para telas menores */
+}
+
+.logo img {
+    max-height: 150px; /* Ajuste mais controlado */
+    width: auto;
+    margin: auto;
+   margin-right: 500px;
+   margin-top: -25px;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-button {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-button:hover {
+    transform: scale(1.15);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .logo img {
+        max-height: 80px;
+    }
+    
+    .social-buttons {
+        margin-top: 10px;
+    }
+}
+
+
+
+
+.svgg {
+    position: absolute;
+    z-index: 900;
+    width: 100%;
+    height: auto;
+    margin-top: 5px;
+}
+
+.textoSvg{
+    background-color: rgb(237, 243, 241);
+    color: #000;
+    margin-top: 100px;
+}
+
+.svggg{
+    margin-top: 100px;
+    position: absolute;
+    width: 100%;
+}
+
+
+.form-container {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.562);
+    width: 100%;
+    max-width: 600px;
+   margin-left: 400px;
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+}
+
+.form-container input, 
+.form-container select, 
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+.form-container input[type="file"] {
+    padding: 5px;
+}
+
+.form-container button {
+    background-color: #cfa20b;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.form-container button:hover {
+    background-color: #8a6b06;
+}
+
+.form-container .file-label {
+    font-size: 16px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-container .file-container {
+    margin-bottom: 20px;
+}
+
+.form-container .file-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px;
+    background-color: #f1f1f1;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+.file-preview img {
+    max-width: 100px;
+    max-height: 100px;
+    margin-right: 10px;
+}
+
+.conosco{
+   font-size: 40px;
+   color: rgb(0, 0, 0);
+   position: absolute;
+   margin-top: 280px;
+ margin-left: 200px;
+ font-family: "DM Serif Text", serif;
+ font-weight: 400;
+ font-style: normal;
+}
+
+
+.sucesso-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #4CAF50;
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  z-index: 9999;
+  display: flex;
+}
+
+#check-icon {
+  margin-right: 10px;
+}
+
+#close-icon {
+  margin-left: 20px;
+  cursor: pointer;
+  font-size: 20px;
+  color: white;
+}
+
+#close-icon:hover {
+  color: #ff0000; /* Cor vermelha ao passar o mouse */
+}
+
+.section {
+    background-color: #000;
+    padding: 40px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.titulo-secao {
+    color: #ffd700;
+    font-size: 2.5em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #000; /* Garante que o título está dentro do fundo preto */
+ text-align: center;
+ font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.container-beneficios {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    background-color: #000;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.beneficio-card {
+    background: linear-gradient(135deg, #111 0%, #222 100%);
+    padding: 20px;
+    border-radius: 12px;
+    width: 23%;
+    min-width: 200px;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+    border: 1px solid rgba(255, 215, 0, 0.4);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    color: #fff;
+}
+
+.beneficio-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.5);
+}
+
+.riscos {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    background-color: #000; /* Fundo preto para a seção de riscos */
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 12px 0;
+    font-size: 1.2em;
+    font-weight: bold;
+    background-color: #222;
+    padding: 10px;
+    border-radius: 8px;
+    width: 60%;
+    color: #fff;
+}
+
+img {
+    width: 26px;
+    height: 26px;
+ 
+}
+
+.botoes {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: inline-block;
+    font-size: 1.1em;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-principal {
+    background: linear-gradient(45deg, #ffd700, #ffb800);
+    color: black;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.5);
+    border: none;
+}
+
+.btn-principal:hover {
+    background: linear-gradient(45deg, #ffb800, #ffd700);
+    transform: scale(1.08);
+    box-shadow: 0 6px 15px rgba(255, 215, 0, 0.6);
+}
+
+.btn-secundario {
+    background-color: #333;
+    color: white;
+    border: 1px solid rgba(255, 215, 0, 0.5);
+}
+
+.btn-secundario:hover {
+    background-color: #444;
+    transform: scale(1.05);
+    border-color: rgba(255, 215, 0, 0.8);
+}
+
+.btn-action {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #ffd700;
+    color: black;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: transform 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-action:hover {
+    transform: scale(1.1);
+    background: #ffb800;
+}
+
+.sectionn{
+    background-color: #000;
+    margin-top: -10px;
+}
+/* Container principal */
+.registro-marca {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #000000;
+}
+
+/* Título estiloso */
+.registro-titulo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #FFD700;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    letter-spacing: 1.5px;
+    text-shadow: 0px 0px 10px rgba(255, 215, 0, 0.8);
+}
+
+/* Grid das etapas */
+.registro-etapas {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Estilo dos cards com um visual tech */
+.registro-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: radial-gradient(circle, rgba(0,0,0,0.9) 40%, rgba(15,15,15,1) 100%);
+    padding: 20px;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 215, 0, 0.5);
+    box-shadow: 0px 0px 15px rgba(255, 215, 0, 0.5);
+    max-width: 360px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    position: relative;
+    overflow: hidden;
+}
+
+.registro-item::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.15) 0%, rgba(0, 0, 0, 0) 70%);
+    transform: rotate(30deg);
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.registro-item:hover::before {
+    opacity: 1;
+}
+
+.registro-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 20px rgba(255, 215, 0, 0.7);
+}
+
+/* Ícones refinados */
+.registro-icone i {
+    font-size: 50px;
+    color: #FFD700;
+    text-shadow: 0px 0px 10px rgba(255, 215, 0, 0.8);
+}
+
+/* Texto do card */
+.registro-conteudo h3 {
+    font-size: 22px;
+    color: #FFD700;
+    margin-bottom: 5px;
+    font-weight: 600;
+    text-shadow: 0px 0px 5px rgba(255, 215, 0, 0.8);
+}
+
+.registro-conteudo p {
+    font-size: 16px;
+    color: #ddd;
+    line-height: 1.5;
+    text-align: left;
+}
+
+/* Botão aprimorado */
+.registro-botao {
+    margin-top: 50px;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    color: #000;
+    border: none;
+    padding: 16px 28px;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out, transform 0.2s;
+    box-shadow: 0px 0px 15px rgba(255, 215, 0, 0.6);
+}
+
+.registro-botao:hover {
+    background: linear-gradient(135deg, #FFC107, #FF8C00);
+    transform: scale(1.08);
+    box-shadow: 0px 0px 20px rgba(255, 215, 0, 0.8);
+}
+
+/* Estilização do container principal */
+
+
+/* Caixa de conteúdo com fundo preto sofisticado */
+.drive-thru-box {
+    background: black;
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+    max-width: 800px;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Título estiloso */
+.drive-thru-titulo {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    color: white;
+    
+}
+
+.drive-thru-titulo span {
+    color: #FFD700;
+    font-weight: 800;
+    text-shadow: 0px 0px 8px rgba(255, 215, 0, 0.8);
+}
+
+/* Texto do parágrafo */
+.drive-thru-texto {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    
+}
+.PROT{
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
+    color: white;
+}
+
+/* Link estiloso */
+.drive-thru-link {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+    color: #FFD700;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+
+.drive-thru-link:hover {
+    color: #FFB800;
+}
+
+/* Elementos decorativos para um toque luxuoso */
+.drive-thru-box::before {
+    content: "";
+    position: absolute;
+    top: -30px;
+    right: -40px;
+    width: 150px;
+    height: 150px;
+  
+    border-radius: 50%;
+    opacity: 0.8;
+    
+}
+
+.drive-thru-box::after {
+    content: "";
+    position: absolute;
+    bottom: -30px;
+    left: -40px;
+    width: 200px;
+    height: 200px;
+
+    border-radius: 50%;
+    opacity: 0.7;
+
+}
+
+/* Estilização da seção */
+.secao-consulta-marca {
+    background: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* Título elegante */
+.titulo-consulta {
+    font-size: 28px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 10px;
+    
+}
+
+.titulo-consulta .destaque-dourado .destaque-douradoo {
+    color: #FFD700;
+    font-weight: 800;
+}
+.titulo-consultaa {
+    font-size: 32px;
+    font-weight: 700;
+    color: black; /* Cor padrão para o texto */
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: 'Roboto', sans-serif; /* Fonte moderna e bonita */
+    text-transform: uppercase;
+}
+
+.destaque-douradoo {
+    color: #ffae00; /* Amarelo ouro para "Liga" */
+    font-family: 'Space Grotesk', sans-serif; /* Fonte elegante e tecnológica */
+    font-weight: bold;
+    text-shadow: 0px 0px 8px rgba(255, 215, 0, 0.8); /* Adiciona um brilho dourado */
+}
+
+/* Texto de descrição */
+.descricao-consulta {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Botão refinado */
+.botao-consulta-marca {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+    color: black;
+    background: #FFD700;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 4px 10px rgba(255, 215, 0, 0.4);
+}
+
+.botao-consulta-marca:hover {
+    background: #E6C300;
+    box-shadow: 0px 6px 15px rgba(255, 215, 0, 0.6);
+}
+
+/* Estilização geral da seção */
+.secao-marcas-registradas {
+    background: white;
+    text-align: center;
+    padding: 60px 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Título estilizado */
+.titulo-marcas {
+    font-size: 28px;
+    font-weight: 700;
+    color: black;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.scroll-container {
+    display: flex;
+    overflow: hidden; /* Impede que conteúdo fora da área visível seja mostrado */
+    height: 300px; /* Define a altura do contêiner */
+    align-items: center;
+    position: relative; /* Necessário para o efeito de animação */
+    background-color: #ffffff; /* Mantém o fundo branco */
+}
+
+.scroll-content {
+    display: flex;
+    animation: scroll 10s linear infinite; /* Rolagem contínua e suave */
+}
+
+.scroll-content img {
+    width: 200px;
+    height: 200px;
+    margin: 0 10px; /* Espaçamento entre as imagens */
+    object-fit: cover; /* Ajusta as imagens sem distorção */
+    border-radius: 10px; /* Bordas arredondadas para um visual agradável */
+}
+
+/* Ajuste na animação */
+@keyframes scroll {
+    from { transform: translateX(0); } /* Ponto inicial */
+    to { transform: translateX(-100%); } /* Move para fora da área visível */
+}
+
+.faq-container {
+    background: #111;
+    color: #FFD700;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+.faq-title {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    background: #222;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    background: #333;
+}
+
+.faq-question {
+    font-size: 18px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.faq-toggle {
+    display: none;
+}
+
+.faq-answer {
+    display: none;
+    padding: 10px;
+    border-top: 1px solid #FFD700;
+    color: #FFF;
+    font-size: 10px;
+}
+
+.faq-toggle:checked + .faq-question .toggle-icon {
+    content: "-";
+}
+
+.faq-toggle:checked + .faq-question + .faq-answer {
+    display: block;
+}
+
+.toggle-icon {
+    margin-right: 10px;
+    font-weight: bold;
+}
+.faq-background {
+    background: #FFF;
+    padding: 40px 0;
+}
+
+.faq-container {
+    background: #111;
+    color: #FFD700;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 1000px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+
+.faq-title {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    background: #222;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    background: #333;
+}
+
+.faq-question {
+    font-size: 23px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.faq-answer {
+    display: none;
+    padding: 10px;
+    border-top: 1px solid #FFD700;
+    color: #FFF;
+    font-size: 20px;
+    text-align: justify;
+}
+
+.toggle-icon {
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+    .sectionn-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 40px;
+        padding: 40px 20px;
+      }
+      
+      .sectionn-form-container {
+        flex: 1 1 400px;
+        max-width: 700px;
+        background-color: #f7f7f7;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        font-size: 23px;
+      }
+      
+      .sectionn-form-container form input,
+      .sectionn-form-container form select,
+      .sectionn-form-container form button {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+      }
+      
+      .sectionn-form-container form button {
+        background-color: #d39e00;
+        color: white;
+        border: none;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      
+      .sectionn-form-container form button:hover {
+        background-color: #b88a00;
+      }
+      
+      .sectionn-file-container {
+        margin-top: 10px;
+      }
+      
+      .sectionn-faq-container {
+        flex: 1 1 400px;
+        max-width: 800px;
+       
+        padding: 30px;
+        border-radius: 10px;
+      }
+      
+      .sectionn-faq-title {
+        font-size: 35px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      
+      .sectionn-faq-item {
+        margin-bottom: 15px;
+      }
+      
+      .sectionn-faq-question {
+        cursor: pointer;
+        font-weight: bold;
+        background-color: #ffffff;
+        padding: 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 23px;
+       
+      }
+      
+      .sectionn-faq-answer {
+        display: none;
+        padding: 10px 12px;
+        background-color: #ffffffea;
+        border-radius: 6px;
+        margin-top: 5px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+   text-align: justify;
+        font-optical-sizing: auto;
+        font-weight: weight;
+      
+        font-size: 23px;
+        color: #000000;
+      }
+      
+      .sectionn-success-message {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #d4edda;
+        color: #155724;
+        border-radius: 6px;
+        border: 1px solid #c3e6cb;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      
+      .sectionn-conosco {
+        text-align: center;
+        font-size: 60px;
+        font-weight: bold;
+        margin-top: 40px;
+        margin-bottom: 30px;
+        color: #000000; /* ou #000, dependendo do fundo */
+        font-family: "Space Grotesk", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+      }
+      .faq-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      
+      .box-esquerda,
+      .box-direita {
+        flex: 1;
+        min-width: 300px; /* ou ajuste conforme o layout desejado */
+      }
+      
+      .faq-title {
+        width: 100%;
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+      }
+      
+      
+      
+      
+      @media (max-width: 768px) {
+        .container {
+          flex-direction: column;
+        }
+      }
+      
+      .inpi {
+        width: 800px;
+        height: auto; /* mantém a proporção original da imagem */
+        max-width: 100%; /* evita que ultrapasse o tamanho do container em telas menores */
+        display: block;
+        margin: 20px auto; /* centraliza e dá margem */
+        width: 100%;
+  height: auto;
+      }
+      
+      footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 30px;
+    }
+    
+    .alert-text {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+    
+    .register-button {
+        background-color: #ffb300;
+        color: white;
+        padding: 12px 25px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 16px;
+        font-weight: bold;
+        display: inline-block;
+        margin: 10px 0;
+    }
+    
+    .register-button:hover {
+        background-color: #e6a100;
+    }
+    
+    .divider {
+        margin: 20px auto;
+        width: 80%;
+        border: 1px solid #444;
+    }
+    
+    .rights {
+        font-size: 14px;
+    }
+    
+    .creator {
+        font-size: 14px;
+    }
+    
+    .creator a {
+        color: #ffbf00;
+        text-decoration: none;
+    }
+    
+    .contact {
+        margin-top: 20px;
+    }
+    
+    .contact-title {
+        font-size: 16px;
+        font-weight: bold;
+    }
+    
+    .contact a {
+        color: #ffbb00;
+        text-decoration: none;
+    }
+    
+    .contact a:hover {
+        text-decoration: underline;
+    }
